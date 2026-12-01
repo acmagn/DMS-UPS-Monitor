@@ -3,6 +3,7 @@
     "name": "Dank UPS Monitor",
     "description": "NUT-powered UPS status for the DankBar with optional alerts and charge history",
     "version": "1.6.0",
+    "requires_dms": ">=2.0.0",
     "license": "MIT",
     "author": "acmagn",
     "icon": "electrical_services",

@@ -3,6 +3,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -570,7 +571,7 @@ PluginComponent {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: root.pillIconName
                     size: (root.emergency || root.criticalAttention) ? Theme.iconSize - 2 : Theme.iconSize - 6
                     color: root.pillIconColor
@@ -612,7 +613,7 @@ PluginComponent {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     name: root.pillIconName
                     size: (root.emergency || root.criticalAttention) ? Theme.iconSize - 2 : Theme.iconSize - 6
                     color: root.pillIconColor
@@ -645,7 +646,7 @@ PluginComponent {
                     width: parent.width
                     spacing: Theme.spacingS
 
-                    DankButton {
+                    DButton {
                         text: "Refresh"
                         iconName: "refresh"
                         onClicked: root.runUpsc()
